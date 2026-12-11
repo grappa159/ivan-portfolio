@@ -1,0 +1,16 @@
+aiohttp
+beautifulsoup4
+dnspython
+fastapi
+httpx
+numpy
+openpyxl
+pandas
+playwright
+requests
+ruff
+sqlalchemy
+streamlit
+tenacity
+uvicorn[standard]
+
